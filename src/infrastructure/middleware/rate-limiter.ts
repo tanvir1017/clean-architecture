@@ -9,6 +9,8 @@ interface RateLimiterOptions {
   message?: string;
 }
 
+// adding comments to just pushing github
+
 export const createRateLimiter = (options: RateLimiterOptions) => {
   const { windowMs, max, standardHeaders, message } = options;
 
